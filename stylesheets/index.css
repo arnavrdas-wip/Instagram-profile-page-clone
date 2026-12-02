@@ -1,0 +1,89 @@
+/*######################### BODY #########################*/
+
+body {
+    background-color:black;
+    color: white;
+    margin: 0px;
+}
+
+/*#################### DISPLAY PICTURE ###################*/
+
+.display-picture {
+    justify-content: left;
+    display: flex;
+    align-items: center;
+    padding-top: 2em;
+    padding-left: 2em;
+}
+
+.display-picture img {
+    border-radius: 50%;
+    max-width: 100px;
+}
+
+@media (min-width: 768px) {
+
+    .display-picture {
+        justify-content: right;
+        padding: 2.5em;
+    }
+
+    .display-picture img {
+        max-width: 150px;
+    }
+
+}
+
+/*########################## BIO #########################*/
+
+.bio {
+    justify-content: left;
+    display: flex;
+    align-items: center;
+    padding-top: 0em;
+    padding-left: 2em;
+    padding-bottom: 1em;
+}
+
+@media (min-width: 768px) {
+
+    .bio {
+        padding-left: 0em;
+        padding-bottom: 1em;
+    }
+
+}
+
+/*######################## FILTER ########################*/
+
+.navtab {
+    margin: 0px;
+    font-size: 1em;
+}
+
+a {
+    margin: 0px;
+    padding: 0.5em;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 10px 0;
+}
+
+a:active {
+    background-color: hsl(0, 0%, 96%);
+    text-decoration: none;
+}
+
+a:link, a:visited {
+    color: hsl(0, 0%, 96%);
+    text-decoration: none;
+}
+
+a:hover {
+    background-color: hsl(0, 0%, 16%);
+    color: hsl(0, 0%, 96%);
+    text-decoration: none;
+}
+
+/*######################### GRID #########################*/
